@@ -1,3 +1,5 @@
+
+
 # Alacritty MCP Server
 
 A Model Context Protocol (MCP) server for controlling Alacritty terminal instances.
@@ -43,7 +45,7 @@ This MCP server enables Claude to interact with terminal applications in powerfu
 - Rust 1.70+
 - Alacritty terminal emulator
 - X11 environment (Linux)
-- System utilities: `xdotool`, `xclip`, `imagemagick` (for screenshots)
+- System utilities: `xdotool`, `xclip`, `xwininfo`, `imagemagick` (for screenshots)
 
 ## Installation
 
